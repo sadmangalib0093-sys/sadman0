@@ -1,0 +1,42 @@
+/* প্রথম পেজের হেডিং স্টাইল */
+/* প্রথম পেজের স্টাইল */
+body {
+    background-color: #000000; /* হালকা আকাশী রঙের ব্যাকগ্রাউন্ড */
+    color: #000000; /* গাঢ় ধূসর রঙের টেক্সট */
+    font-family: Arial, sans-serif; /* সহজ পাঠযোগ্য ফন্ট */
+    text-align: center; /* কেন্দ্রীয়ভাবে টেক্সট অবস্থান */
+    padding-top: 20%; /* উপরের দিকে কিছু স্পেস */
+}
+
+button {
+    background-color: #da0505; /* সবুজ রঙের বাটন */
+    color: rgb(255, 255, 255); /* সাদা টেক্সট */
+    border: none; /* বর্ডার নেই */
+    padding: 10px 20px; /* যথাযথ প্যাডিং */
+    text-align: center; /* টেক্সট কেন্দ্রীয়ভাবে */
+    text-decoration: none; /* আন্ডারলাইন নেই */
+    display: inline-block; /* ইনলাইন ব্লক */
+    font-size: 16px; /* ফন্ট সাইজ */
+    margin-top: 20px; /* উপরে মার্জিন */
+    cursor: pointer; /* মাউস কার্সার পয়েন্টার হবে */
+}
+
+h1 {
+    font-size: 3em; /* বড় ফন্ট সাইজ */
+    color: #ff66b2; /* গোলাপী রঙের টেক্সট */
+    background: linear-gradient(135deg, #ff66b2, #ffccff); /* গ্রাডিয়েন্ট ব্যাকগ্রাউন্ড */
+    padding: 20px;
+    border-radius: 10px; /* হালকা গোলকরা কোণ */
+    box-shadow: 0 0 20px rgba(255, 102, 178, 0.5); /* নরম শ্যাডো */
+    animation: glow 3s infinite alternate; /* অ্যানিমেশন */
+    text-align: center;
+}
+
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 10px #ff66b2, 0 0 20px #ff66b2; /* প্রথমে হালকা গ্লো */
+    }
+    100% {
+        text-shadow: 0 0 20px #ff66b2, 0 0 40px #ff66b2; /* শেষে বেশি গ্লো */
+    }
+}
